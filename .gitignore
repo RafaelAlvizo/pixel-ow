@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.checks/
+.vite/
+*.log
+.env*
+.DS_Store
+Thumbs.db

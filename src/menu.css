@@ -1,0 +1,566 @@
+#menu {
+  position: fixed;
+  inset: 0;
+  background: #100c22a8;
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  touch-action: pan-y;
+}
+#menu section {
+  display: flex;
+  flex-direction: column;
+  max-height: 93dvh;
+  width: min(57rem, 94vw);
+  background: linear-gradient(133deg, #282344fa, #14162dfc 83%);
+  border: 1px solid #ffffff36;
+  border-radius: 1rem;
+  box-shadow: 0 1.7rem 6rem #1009257a;
+  overflow: hidden;
+}
+header,
+footer,
+.resources,
+.stat,
+.level,
+.brand,
+nav,
+.buttons,
+.item {
+  display: flex;
+  align-items: center;
+}
+header,
+footer,
+.stat,
+.item {
+  justify-content: space-between;
+}
+header {
+  padding: 1.4rem 2.2rem 1.25rem;
+  gap: 1.7rem;
+}
+.brand {
+  font: bold italic 2.26rem/1 'Chakra Petch';
+  letter-spacing: -0.05em;
+  text-shadow: 0 0.21rem #151027;
+}
+.brand img {
+  height: 2.44rem;
+  margin-right: 0.7rem;
+}
+.brand em {
+  color: var(--gold);
+  margin-left: 0.24em;
+}
+.resources {
+  margin-left: auto;
+  gap: 0.38rem;
+  font-size: 1.09rem;
+}
+.resources img:nth-of-type(2) {
+  margin-left: 0.75rem;
+}
+header button {
+  display: grid;
+  place-items: center;
+  border-radius: 0.4rem;
+  background: #ffffff12;
+  width: 2.23rem;
+  height: 2.23rem;
+}
+header button svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+nav {
+  background: #12132691;
+  padding: 0 2rem;
+  gap: 1.4rem;
+  border-block: 1px solid #ffffff15;
+}
+nav button {
+  font-size: 0.96rem;
+  color: #ccc9d8;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 1rem 0.3rem 0.82rem;
+  border-bottom: 0.18rem solid transparent;
+}
+nav button.current {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+nav button:hover {
+  color: white;
+}
+article {
+  padding: 2rem 2.24rem;
+  overflow-y: auto;
+  scrollbar-color: #5f5a7d transparent;
+}
+article p,
+.directive {
+  font: 500 0.97rem/1.55 'Space Grotesk';
+  color: #d3cfe2;
+  margin: 0.62rem 0;
+}
+article h1,
+article h2 {
+  margin: 0.6rem 0 0.38rem;
+  font-size: 2.47rem;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+article h2 {
+  font-size: 1.8rem;
+}
+article .eyebrow {
+  color: var(--gold);
+  font-size: 0.92rem;
+  letter-spacing: 0.14em;
+}
+article .pauseContent,
+.mapPage {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 2.8rem;
+  align-items: center;
+}
+.directive {
+  margin-top: 1.3rem;
+  border-left: 0.18rem solid var(--gold);
+  padding-left: 1rem;
+  color: #c6bfd9;
+}
+.buttons {
+  gap: 0.78rem;
+  margin-top: 1.8rem;
+  flex-wrap: wrap;
+}
+.primary,
+.secondary,
+.danger,
+.item button,
+.switch {
+  padding: 0.76rem 1.1rem;
+  border-radius: 0.42rem;
+  background: #393653;
+  letter-spacing: 0.01em;
+  border: 1px solid #ffffff26;
+}
+.primary,
+.item button {
+  background: var(--gold);
+  color: #211828;
+  border-color: transparent;
+}
+.danger {
+  background: #b33157;
+}
+.record {
+  background: #0c0d206e;
+  padding: 1.2rem 1.4rem;
+  border-radius: 0.6rem;
+  border: 1px solid #ffffff15;
+}
+.level {
+  gap: 0.82rem;
+  font-size: 1.25rem;
+  padding-bottom: 0.9rem;
+}
+.level img.face {
+  width: 3rem;
+  border-radius: 0.36rem;
+}
+.level small {
+  display: block;
+  color: var(--gold);
+  font-size: 0.85rem;
+  margin-top: 0.12rem;
+}
+.stat {
+  padding: 0.63rem 0;
+  border-top: 1px solid #ffffff19;
+  font-size: 0.96rem;
+  gap: 1rem;
+}
+.stat span {
+  color: #d6d4e7;
+  font-family: 'Space Grotesk';
+  font-weight: 500;
+}
+footer {
+  background: #10102593;
+  padding: 0.92rem 2.24rem;
+  font-size: 0.88rem;
+  color: #c1bbd2;
+  gap: 1rem;
+}
+footer button {
+  color: white;
+}
+.mapPage {
+  gap: 1.64rem;
+  grid-template-columns: 1.25fr 1fr;
+}
+#bigMap {
+  width: 100%;
+  border: 1px solid #b8a9ee57;
+  border-radius: 0.48rem;
+  cursor: crosshair;
+  display: block;
+}
+.legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  list-style: none;
+  gap: 0.7rem 0.5rem;
+  padding: 1rem 0;
+  font: 600 0.89rem 'Space Grotesk';
+}
+.legend i {
+  display: inline-block;
+  width: 0.66rem;
+  height: 0.66rem;
+  border-radius: 0.14rem;
+  transform: rotate(45deg);
+  margin-right: 0.6rem;
+}
+.controls,
+.store {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 2.3rem;
+  margin: 1.13rem 0;
+}
+.controls .stat {
+  padding: 0.6rem 0;
+}
+.controls kbd {
+  font-size: 0.9rem;
+  padding: 0.27rem 0.62rem;
+}
+.store {
+  gap: 0.83rem;
+}
+.item {
+  padding: 1rem 0.97rem;
+  border: 1px solid #ffffff1c;
+  background: #ffffff08;
+  border-radius: 0.52rem;
+  gap: 0.68rem;
+}
+.item p {
+  margin: 0.28rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.27;
+}
+.item small {
+  color: var(--cyan);
+  margin-left: 0.3rem;
+}
+.item button {
+  padding: 0.57rem;
+  min-width: 4.6rem;
+}
+.item button:disabled {
+  background: #43405d;
+  color: #a8a1bb;
+}
+.settings > .eyebrow {
+  margin-bottom: 1rem;
+}
+.switch {
+  min-width: 4.5rem;
+  padding: 0.47rem;
+}
+.switch[aria-pressed='true'] {
+  color: #192130;
+  background: var(--cyan);
+}
+.settings input {
+  accent-color: var(--gold);
+  width: 42%;
+}
+.settings p {
+  margin-top: 1.3rem;
+}
+@media (max-width: 760px) {
+  :root {
+    --edge: 1rem;
+  }
+  .compass {
+    top: 4.25rem;
+    left: auto;
+    right: 0.7rem;
+    transform: none;
+  }
+  .clock {
+    display: none;
+  }
+  .radar {
+    bottom: 1.1rem;
+  }
+  #mapOpen {
+    width: 8.25rem;
+    height: 8.25rem;
+  }
+  .ammo {
+    bottom: 6.2rem;
+  }
+  .slot {
+    width: 3.3rem;
+    height: 3.3rem;
+  }
+  .slot .rifle,
+  .slot .shotgun,
+  .slot .pistol {
+    width: 2.96rem;
+  }
+  .stats {
+    transform: scale(0.86);
+    transform-origin: 0 0;
+  }
+  .utility {
+    gap: 0.25rem;
+  }
+  .chip {
+    padding: 0 0.36rem;
+  }
+  .mission {
+    max-width: 19.6rem;
+    padding-right: 1.4rem;
+  }
+  #buildInfo {
+    white-space: normal;
+    max-width: 18rem;
+  }
+  #toasts {
+    top: 8rem;
+    max-width: 15rem;
+  }
+  article,
+  header {
+    padding: 1.3rem;
+  }
+  nav {
+    padding: 0 1rem;
+    justify-content: space-between;
+    gap: 0.3rem;
+  }
+  nav button {
+    font-size: 0.86rem;
+  }
+  .brand {
+    font-size: 1.8rem;
+  }
+  .brand img {
+    height: 1.9rem;
+  }
+  .resources {
+    font-size: 0.91rem;
+  }
+  .resources img.pix {
+    width: 1.09rem;
+  }
+  footer {
+    padding: 0.78rem 1.1rem;
+  }
+}
+@media (max-width: 540px) {
+  article .pauseContent,
+  .mapPage,
+  .controls,
+  .store {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+  .controls {
+    gap: 0;
+  }
+  .brand img {
+    display: none;
+  }
+  .legend {
+    gap: 0.5rem;
+    padding: 0.4rem 0;
+  }
+  .compass {
+    display: none;
+  }
+  .radar {
+    bottom: 6rem;
+  }
+  .rounds b {
+    font-size: 2.72rem;
+  }
+  .ammoactions {
+    font-size: 0.72rem;
+  }
+  .ammo strong {
+    font-size: 0.75rem;
+  }
+  .slot {
+    width: 3.7rem;
+    height: 3.7rem;
+  }
+}
+.touch .slot kbd,
+.touch .ammoactions,
+.touch #mapOpen kbd {
+  display: none;
+}
+.touch .slot .pix {
+  transform: none;
+}
+.touch .ammo {
+  bottom: 6.1rem;
+}
+.touch .radar {
+  bottom: 12.1rem;
+}
+.touch #mapOpen {
+  width: 7.2rem;
+  height: 7.2rem;
+}
+.touch .radar > span {
+  font-size: 0.74rem;
+}
+.touch #interact {
+  bottom: 29%;
+}
+#stick {
+  position: absolute;
+  left: 2rem;
+  bottom: 1.8rem;
+  width: 8.7rem;
+  height: 8.7rem;
+  border-radius: 50%;
+  background: #14152c66;
+  border: 2px solid #ffffff60;
+  display: grid;
+  place-items: center;
+}
+#stick div {
+  width: 43%;
+  height: 43%;
+  border-radius: 50%;
+  background: #ffffff7d;
+  border: 0.15rem solid white;
+}
+#touchBtns button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  bottom: 1.58rem;
+  right: 1.3rem;
+  width: 3.3rem;
+  height: 3.3rem;
+  border-radius: 50%;
+  background: #12132994;
+  border: 0.14rem solid #ffffff96;
+  font-size: 1.36rem;
+}
+#touchBtns [data-mobile='fire'] {
+  right: 5.39rem;
+  width: 4.6rem;
+  height: 4.6rem;
+  bottom: 1.47rem;
+  font-size: 2.7rem;
+  color: var(--gold);
+  border-color: var(--gold);
+}
+#touchBtns [data-mobile='aim'] {
+  right: 10.7rem;
+  bottom: 1.67rem;
+  font-size: 2rem;
+}
+#touchBtns [data-mobile='Space'] {
+  right: 1.5rem;
+  bottom: 5.57rem;
+}
+#touchBtns [data-mobile='KeyE'] {
+  right: 1.6rem;
+  bottom: 9.4rem;
+}
+#touchBtns [data-mobile='KeyF'] {
+  right: 5.5rem;
+  bottom: 9.4rem;
+}
+#touchBtns [data-mobile='KeyR'] {
+  right: 9.5rem;
+  bottom: 9.4rem;
+}
+#touchBtns [data-mobile='Tab'] {
+  top: 4.1rem;
+  right: 1.2rem;
+  width: 2.8rem;
+  height: 2.8rem;
+}
+.touch .ammo,
+.touch .speed {
+  bottom: 13.5rem;
+  transform: scale(0.81);
+  transform-origin: bottom right;
+}
+.touch .compass {
+  left: 50%;
+  transform: translateX(-50%);
+  top: 1rem;
+  right: auto;
+}
+@media (pointer: coarse) and (max-width: 560px) {
+  .touch .loadout {
+    bottom: 0.87rem;
+  }
+  .touch .ammo,
+  .touch .speed {
+    bottom: 18.7rem;
+  }
+  .touch .radar {
+    bottom: 17rem;
+  }
+  #stick {
+    bottom: 6.5rem;
+    left: 1.2rem;
+  }
+  #touchBtns {
+    position: absolute;
+    inset: 0 0 4.8rem;
+  }
+  #toasts {
+    top: 10rem;
+  }
+  .touch #interact {
+    bottom: 36%;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  :root {
+    --edge: 0.85rem;
+    font-size: clamp(8px, 2.45vh, 12px);
+  }
+  .touch .radar {
+    bottom: 11rem;
+  }
+  .touch .ammo {
+    bottom: 13.7rem;
+  }
+  .touch .compass {
+    display: block;
+  }
+  .touch #toasts {
+    right: 4.5rem;
+    top: 4rem;
+    max-width: 19rem;
+  }
+  .touch #interact {
+    bottom: 23%;
+  }
+  article,
+  header {
+    padding: 1rem 1.6rem;
+  }
+}

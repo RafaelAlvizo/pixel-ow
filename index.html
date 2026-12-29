@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1"
+    />
+    <meta name="theme-color" content="#1c1635" />
+    <meta
+      name="description"
+      content="Explora Sunset Bay, conduce por la costa y recupera los seis nodos de una ciudad de vóxeles en este juego de acción en tercera persona."
+    />
+    <link rel="icon" href="./sun.svg" type="image/svg+xml" />
+    <title>Sunset Bay — Pixel OW</title>
+    <style>
+      body {
+        margin: 0;
+        background: #201b38;
+        color: white;
+      }
+      #view {
+        display: block;
+        width: 100vw;
+        height: 100dvh;
+        image-rendering: pixelated;
+      }
+      #loading {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        text-align: center;
+        font: 900 18px monospace;
+        letter-spacing: 2px;
+        background: #201b38;
+        z-index: 50;
+      }
+      #loading b {
+        font-size: clamp(24px, 6vw, 76px);
+        color: #ffce43;
+        text-shadow: 4px 5px #e33670;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="view" tabindex="0" aria-label="Sunset Bay, juego de acción en tercera persona"></canvas>
+    <div id="hud"></div>
+    <div id="menu" hidden></div>
+    <div id="loading">
+      <b>SUNSET BAY</b>
+      <p>Preparando la ciudad…</p>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
